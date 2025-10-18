@@ -1,0 +1,8 @@
+[
+null,
+{"id":1,"battlerName":"Battlersungjinattempt","characterIndex":0,"characterName":"Sungjinwooattempt","classId":1,"equips":[1,1,2,8,0],"faceIndex":0,"faceName":"Joohee","traits":[],"initialLevel":99,"maxLevel":99,"name":"Sung Jin-woo","nickname":"Jin-woo","note":"","profile":"An E rank Hunter, Also known as the Weakest Hunter."},
+{"id":2,"battlerName":"Official Igris","characterIndex":0,"characterName":"","classId":6,"equips":[7,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":30,"maxLevel":99,"name":"[Summon] Igris","nickname":"Igris","note":"","profile":""},
+{"id":3,"battlerName":"Tank_Actor","characterIndex":0,"characterName":"","classId":6,"equips":[7,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":40,"maxLevel":99,"name":"[Summon] Tank","nickname":"Tank","note":"","profile":""},
+{"id":4,"battlerName":"TuskBattler","characterIndex":0,"characterName":"","classId":6,"equips":[8,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":50,"maxLevel":99,"name":"[Summon] Tusk","nickname":"Tusk","note":"","profile":""},
+{"id":5,"battlerName":"kaiselBattler","characterIndex":0,"characterName":"","classId":6,"equips":[10,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":60,"maxLevel":99,"name":"[Summon] Kaisel","nickname":"Kaisel","note":"","profile":""}
+]
